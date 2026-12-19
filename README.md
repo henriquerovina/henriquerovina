@@ -16,11 +16,8 @@
 
 - 🔭 Building [Philocontext](https://github.com/henriquerovina/philocontext), an app that turns a philosophy text into historical context, an argument breakdown and a study guide
 - 🎓 Studying Computer Science at UW-La Crosse
-- 🏭 Summer 2026 trainee at EMS, where I built two automation tools in Python
-- 🌎 Brazilian and Italian 🇧🇷 🇮🇹, studying in the US 🇺🇸
-- 🗣 Fluent in English, Portuguese and Spanish
+- 🌎 Brazilian-Italian 🇧🇷 🇮🇹, fluent in English, Portuguese and Spanish
 - 🧱 Comfortable across the stack, from low-level C to a React front end
-- 💬 Reach me on [LinkedIn](https://www.linkedin.com/in/henriquerovina/)
 
 ---
 
@@ -76,7 +73,3 @@ Upload a philosophy PDF, or just a title and author, and get metadata, historica
 - **[mips-instruction-decoder](https://github.com/henriquerovina/mips-instruction-decoder)**: a MIPS instruction decoder in C
 - **[personal-portfolio](https://github.com/henriquerovina/personal-portfolio)**: my portfolio site, built with Astro
 - **[newspaper4u](https://github.com/henriquerovina/newspaper4u)**: a JavaScript project
-
----
-
-<p align="center"><i>Building one commit at a time.</i></p>
