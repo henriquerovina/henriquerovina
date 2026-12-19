@@ -17,6 +17,7 @@
 - 🔭 Building [Philocontext](https://github.com/henriquerovina/philocontext), an app that turns a philosophy text into historical context, an argument breakdown and a study guide
 - 🎓 Studying Computer Science at UW-La Crosse
 - 🏭 Summer 2026 trainee at EMS, where I built two automation tools in Python
+- 🌎 Brazilian and Italian 🇧🇷 🇮🇹, studying in the US 🇺🇸
 - 🧱 Comfortable across the stack, from low-level C to a React front end
 - 💬 Reach me on [LinkedIn](https://www.linkedin.com/in/henriquerovina/)
 
