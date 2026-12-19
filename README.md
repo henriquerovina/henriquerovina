@@ -62,8 +62,13 @@ Upload a philosophy PDF, or just a title and author, and get metadata, historica
 **[Portfolio](https://github.com/henriquerovina/personal-portfolio)** ![status](https://img.shields.io/badge/status-completed-brightgreen)
 My personal website, built with Astro and deployed on Vercel. [See it live](https://personal-portfolio-hrovina.vercel.app).
 
-**Other projects**
+**Built while studying**
+
+Personal projects I built alongside my classes to practice and apply what I was learning.
 
 - **[shortest-path-finder](https://github.com/henriquerovina/shortest-path-finder)**: shortest-path algorithms in Java
 - **[mips-instruction-decoder](https://github.com/henriquerovina/mips-instruction-decoder)**: a MIPS instruction decoder in C
+
+**Other projects**
+
 - **[newspaper4u](https://github.com/henriquerovina/newspaper4u)**: a JavaScript project
