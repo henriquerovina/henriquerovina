@@ -16,8 +16,7 @@
 ### 👨‍💻 About me
 
 - 🔭 Building [Philocontext](https://github.com/henriquerovina/philocontext), an app that turns a philosophy text into historical context, an argument breakdown and a study guide
-- 🎓 Computer Science student at the University of Wisconsin-La Crosse
-- 🧱 Full-stack, from low-level C to Python APIs and React front ends
+- 🧠 Studying AI and machine learning
 - 🌎 Fluent in English, Portuguese and Spanish
 
 ---
