@@ -15,9 +15,9 @@
 ### 👨‍💻 About me
 
 - 🔭 Building [Philocontext](https://github.com/henriquerovina/philocontext), an app that turns a philosophy text into historical context, an argument breakdown and a study guide
-- 🎓 Studying Computer Science at UW-La Crosse
+- 🎓 Computer Science student at the University of Wisconsin-La Crosse
+- 🧱 Full-stack, from low-level C to Python APIs and React front ends
 - 🌎 Brazilian-Italian 🇧🇷 🇮🇹, fluent in English, Portuguese and Spanish
-- 🧱 Comfortable across the stack, from low-level C to a React front end
 
 ---
 
@@ -51,14 +51,6 @@
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
-
----
-
-### 💼 Experience
-
-**Summer Trainee, EMS** · 10-week international program
-- **FMEA Revisor**: a Python app with a Streamlit front end that cuts FMEA processing from one week to two days.
-- **Packaging Optimizer**: a Python app with a Flet front end that uses a Linear Mixed Model to simulate packaging scenarios before production, predicting productivity and saving a day per test.
 
 ---
 
