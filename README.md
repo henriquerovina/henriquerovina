@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/henriquerovina/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://personal-portfolio-hrovina.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/henriquerovina?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
@@ -17,7 +18,7 @@
 - 🔭 Building [Philocontext](https://github.com/henriquerovina/philocontext), an app that turns a philosophy text into historical context, an argument breakdown and a study guide
 - 🎓 Computer Science student at the University of Wisconsin-La Crosse
 - 🧱 Full-stack, from low-level C to Python APIs and React front ends
-- 🌎 Brazilian-Italian 🇧🇷 🇮🇹, fluent in English, Portuguese and Spanish
+- 🌎 Fluent in English, Portuguese and Spanish
 
 ---
 
@@ -63,5 +64,5 @@ Upload a philosophy PDF, or just a title and author, and get metadata, historica
 
 - **[shortest-path-finder](https://github.com/henriquerovina/shortest-path-finder)**: shortest-path algorithms in Java
 - **[mips-instruction-decoder](https://github.com/henriquerovina/mips-instruction-decoder)**: a MIPS instruction decoder in C
-- **[personal-portfolio](https://github.com/henriquerovina/personal-portfolio)**: my portfolio site, built with Astro
+- **[personal-portfolio](https://github.com/henriquerovina/personal-portfolio)**: my portfolio site, built with Astro ([live](https://personal-portfolio-hrovina.vercel.app))
 - **[newspaper4u](https://github.com/henriquerovina/newspaper4u)**: a JavaScript project
