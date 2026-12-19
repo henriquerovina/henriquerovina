@@ -54,14 +54,16 @@
 
 ---
 
-### 🚀 What I'm building
+### 🚀 Projects
 
 **[Philocontext](https://github.com/henriquerovina/philocontext)** ![status](https://img.shields.io/badge/status-beta-yellow)
 Upload a philosophy PDF, or just a title and author, and get metadata, historical background, the argument laid out step by step and a study guide. React + FastAPI, with bring-your-own LLM key.
+
+**[Portfolio](https://github.com/henriquerovina/personal-portfolio)** ![status](https://img.shields.io/badge/status-completed-brightgreen)
+My personal website, built with Astro and deployed on Vercel. [See it live](https://personal-portfolio-hrovina.vercel.app).
 
 **Other projects**
 
 - **[shortest-path-finder](https://github.com/henriquerovina/shortest-path-finder)**: shortest-path algorithms in Java
 - **[mips-instruction-decoder](https://github.com/henriquerovina/mips-instruction-decoder)**: a MIPS instruction decoder in C
-- **[personal-portfolio](https://github.com/henriquerovina/personal-portfolio)**: my portfolio site, built with Astro ([live](https://personal-portfolio-hrovina.vercel.app))
 - **[newspaper4u](https://github.com/henriquerovina/newspaper4u)**: a JavaScript project
