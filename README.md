@@ -70,4 +70,3 @@ My personal website, built with Astro and deployed on Vercel. [See it live](http
 Earlier work, not actively maintained.
 
 - **[mips-instruction-decoder](https://github.com/henriquerovina/mips-instruction-decoder)**: a MIPS instruction decoder in C, built for coursework
-- **[newspaper4u](https://github.com/henriquerovina/newspaper4u)**: a JavaScript project
