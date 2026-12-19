@@ -59,16 +59,15 @@
 **[Philocontext](https://github.com/henriquerovina/philocontext)** ![status](https://img.shields.io/badge/status-beta-yellow)
 Upload a philosophy PDF, or just a title and author, and get metadata, historical background, the argument laid out step by step and a study guide. React + FastAPI, with bring-your-own LLM key.
 
+**[UWL Campus Navigator](https://github.com/henriquerovina/shortest-path-finder)** ![status](https://img.shields.io/badge/status-completed-brightgreen)
+A Java Swing app that finds the shortest walking route between buildings at UW-La Crosse using Dijkstra's algorithm. It picks the best entrance for you, shows distance and walking time, and includes an editor for tracing sidewalks on the satellite map.
+
 **[Portfolio](https://github.com/henriquerovina/personal-portfolio)** ![status](https://img.shields.io/badge/status-completed-brightgreen)
 My personal website, built with Astro and deployed on Vercel. [See it live](https://personal-portfolio-hrovina.vercel.app).
 
-**Built while studying**
+**Older projects**
 
-Personal projects I built alongside my classes to practice and apply what I was learning.
+Earlier work, not actively maintained.
 
-- **[shortest-path-finder](https://github.com/henriquerovina/shortest-path-finder)**: shortest-path algorithms in Java
-- **[mips-instruction-decoder](https://github.com/henriquerovina/mips-instruction-decoder)**: a MIPS instruction decoder in C
-
-**Other projects**
-
+- **[mips-instruction-decoder](https://github.com/henriquerovina/mips-instruction-decoder)**: a MIPS instruction decoder in C, built for coursework
 - **[newspaper4u](https://github.com/henriquerovina/newspaper4u)**: a JavaScript project
