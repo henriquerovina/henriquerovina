@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Henrique</h1>
 
 <p align="center">
-  <b>Computer Science student</b> @ University of Wisconsin-La Crosse<br>
+  <b>Computer Science </b> @ University of Wisconsin-La Crosse<br>
   Python · TypeScript · Java · C · La Crosse, WI 🇺🇸
 </p>
 
