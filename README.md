@@ -16,7 +16,7 @@
 ### 👨‍💻 About me
 
 - 🔭 Building [Philocontext](https://github.com/henriquerovina/philocontext), an app that turns a philosophy text into historical context, an argument breakdown and a study guide
-- 🧠 Studying AI and machine learning
+- 🧠 Studying AI, machine learning and philosophy
 - 🌎 Fluent in English, Portuguese and Spanish
 
 ---
